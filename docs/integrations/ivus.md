@@ -125,6 +125,8 @@ Tool | Auth | Description
 ## Additional resources
 
 - [IVUS Platform](https://ivus.app/)
+- [IVUS Tools & Integrations Catalog](https://ivus.app/integrations)
 - [IVUS MCP Interactive App Preview](https://mcp.ivus.app/mcp/app)
 - [IVUS MCP Discovery Endpoint](https://mcp.ivus.app/mcp)
+- [IVUS Compliance Manifest (JSON)](https://ivus.app/.well-known/compliance.json)
 - [IVUS Privacy Policy](https://ivus.app/privacy)
